@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>My hobbies</title>
+        <style>
+            body.light{
+                color: black;
+                background: aqua;
+            }
+            button{
+                display: block;
+                margin: 10px;
+            }
+            .text-entry{
+                margin-top: 15px;
+                margin-bottom: 20px;
+            }
+        </style>
+        <body>
+            <h1>My Hobbies</h1>
+            <p id="story">Dheera, a girl of 11 years, is a girl with many hobbies.</p>
+            <button onclick="goLight()">Her vibes!</button>
+            <div class="text-entry">She is very friendly. Here is a message from her : "Hi! How are you? What's your name?" <input type="text" id="name"></div>
+            <button onclick="reply()">Here's her reply to you!</button>
+            <button onclick="music()">Her musical hobbies</button>
+            <button onclick="tech()">Her techie hobbies</button>
+            <button onclick="sport()">Her sporty hobbies</button>
+            <script>
+                function goLight(){
+                    document.body.className="light"
+                }
+                function reply(){
+                    var personName = document.getElementById("Name").value;
+                    alert("It is so nice to meet you," + personName);
+                }
+                function music(){
+                    document.getElementById("story").innerHTML="When she was five, her dad bought her a four-stringed guitar (she broke one of the four strings off!). On her 11th birthday, her mom and dad bought her a piano (which she played beautifully!)."
+                }
+                function tech(){
+                    document.getElementById("story").innerHTML="At her school, (since second grade) she has always been good at ICT (Information Communication Technology). At home, she does coding classes."
+                }
+                function sporty(){
+                    document.getElementById("story").innerHTML="She likes to play football. She loves playing badminton. She does karate (and is a brown belt 3 in that) and loves swimming (especially backfloat!)."
+                }
+            </script>
+        </body>
+    </head>
+</html>
